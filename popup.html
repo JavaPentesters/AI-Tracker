@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>AI Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Tracker</h1>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="all">智能体</button>
+      <button class="tab-btn" data-tab="china">大模型</button>
+      <button class="tab-btn" data-tab="domestic">国内</button>
+    </div>
+    <div class="news-container">
+      <div id="news-list" class="news-list">
+        <!-- 新闻内容将通过JavaScript动态加载 -->
+      </div>
+    </div>
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html> 

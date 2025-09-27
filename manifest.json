@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "AI Tracker",
+  "version": "1.0",
+  "description": "获取AI编程IDE工具的最新消息",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://dev.to/*",
+    "https://www.reddit.com/*",
+    "https://www.infoq.cn/*",
+    "https://blog.csdn.net/*",
+    "https://www.zhihu.com/*",
+    "https://juejin.cn/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/icon16.png",
+      "48": "images/icon48.png",
+      "128": "images/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  }
+} 
